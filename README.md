@@ -1,11 +1,8 @@
-> **Archived, no longer maintained.** The projects this installs (gpt4all-ui, llama.cpp) have changed since it was written, and the one-line installer below now returns 404.
+> **This repository is archived.** The scripts below were written in April 2023 for projects that have since changed and no longer work as written.
+>
+> Known problems in `autogpt4all.sh`: it installs the apt package `docker`, which on Debian and Ubuntu is not the Docker engine (`docker.io` is); it downloads `tokenizer.model` from a Hugging Face page URL (`/blob/`) that returns an HTML page, not the file; it installs some packages with a bare `pip`; and it clones the current head of gpt4all, gpt4all-ui and llama.cpp, not the April 2023 versions it was written for.
 
-# THIS REPO IS OUTDATED USE THE NEW UPDATED VERSION FOUND ON THE GPT4ALL-UI REPO:
-```
-mkdir -p ~/gpt4all-ui && curl -L https://raw.githubusercontent.com/nomic-ai/gpt4all-ui/main/webui.sh -o ~/gpt4all-ui/webui.sh && chmod +x ~/gpt4all-ui/webui.sh && cd ~/gpt4all-ui && ./webui.sh
-```
-
-# <img src="https://images.gamebanana.com/img/ico/sprays/5368ee7322ced.gif" width="75"> AutoGPT4All
+# AutoGPT4All
 Automatically create your own AI, no API key, No "as a language model" BS, host it locally, so no regulation can stop you! This script also grabs and installs a UI for you, and converts your Bin properly.
 
 I created this because I had to grab all three repos, and review the issues of two of the repos in order to implement fixes for GPT4ALL-UI. This script was my solution to having a "download and run it" kind of script that would allow me to put his amazing AI any computer running some versions of linux quickly. 
@@ -20,18 +17,18 @@ It's come to my attention that shortly after I posted this script the original G
 You can still use this script in spite of that if you want to (use it at your own risk). 
 
 
-# <img src="https://img1.picmix.com/output/stamp/normal/0/9/7/2/522790_2c559.gif" width="75"> AutoGPT4ALL-UI
+# AutoGPT4ALL-UI
 
 **AutoGPT4ALL-UI** is a script designed to automate the installation and setup process for GPT4ALL and its user interface. The script takes care of downloading the necessary repositories, installing required dependencies, and configuring the application for seamless use. This repository provides a script for Linux (Debian-based) and an untested script for macOS.
 
-# <img src="https://shopcolors.archroma.com/Content/Images/loading-circle-with-ball.gif" width="75"> Prerequisites
+# Prerequisites
 
 Before running the script, make sure you have the following prerequisites installed on your system:
 
 - macOS: [Homebrew](https://brew.sh/)
 - Linux (Debian-based): `apt` and `sudo`, and a distribution that offers the `python3.11-dev` package (autogpt4all.sh line 29)
 
-# <img src="https://usagif.com/wp-content/uploads/loading-1.gif" width="75"> Usage
+# Usage
 
 To use AutoGPT4ALL-UI, follow the steps below:
 
@@ -60,11 +57,11 @@ The script works in `~/Downloads`, clones gpt4all, gpt4all-ui and llama.cpp ther
 
 Contributions to AutoGPT4ALL-UI are welcome! The script is provided AS IS. I am not doing any updates to it, or any modifications so feel free to run with it and do whatever you want. 
 
-# <img src="https://media.giphy.com/media/aFrgqGf8CtBhm/giphy.gif" width="125"> License
+# License
 
 AutoGPT4ALL-UI is released under the GNU General Public License v3.0 (see [LICENSE](LICENSE)).
 
-# <img src="https://media.tenor.com/NRCKemMTCx8AAAAC/hideo-kojima-credits.gif" width="125"> Credits
+# Credits
 
 The only reason I could make this is thanks to the following projects, which you should star:
 1. GPT4ALL: https://github.com/nomic-ai/gpt4all
